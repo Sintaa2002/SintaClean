@@ -19,10 +19,10 @@ export const services: Service[] = [
   {
     usluge: "dubinsko-ciscenje-namjestaja-zagreb",
     title: "Dubinsko čišćenje kauča i namještaja",
-    titleDesc: "Profesionalno čišćenje svih tkaninastih površina u Zagrebu, Zaprešiću, Samoboru i okolici",
-    subTitle: "Profesionalno uklanjanje prljavštine, mrlja i neugodnih mirisa",
+    titleDesc: "Dubinsko čišćenje svih tkaninastih površina u Zagrebu, Zaprešiću, Samoboru i okolici",
+    subTitle: "Dubinsko čišćenje prljavštine, mrlja i neugodnih mirisa",
     description:
-      "Profesionalno dubinsko čišćenje kutnih garnitura, tepiha, madraca, auto-sjedala te svih tapiciranih površina uz korištenje visokokvalitetnih sredstava i moderne opreme. Uklanjamo tvrdokorne mrlje, neugodne mirise, grinje i alergene, vraćajući svježinu i higijenu vašem prostoru. Brza, pouzdana i detaljna usluga prilagođena vašim potrebama.",
+      "Profesionalno dubinsko čišćenje kutnih garnitura, trosjeda, fotelja, tepiha, madraca, auto-sjedala i svih vrsta tapeciranog namještaja. Specijalizirani smo za dubinsko pranje i čišćenje tapeciranih površina, uklanjanje tvrdokornih mrlja, neugodnih mirisa, grinja, bakterija i alergena. Koristimo profesionalnu opremu i visokokvalitetna sredstva za čišćenje kako bismo vašem namještaju vratili svježinu, čistoću i uredan izgled. Nudimo kvalitetno, temeljito i pouzdano dubinsko čišćenje uz individualan pristup svakom klijentu. Zatražite ponudu za dubinsko čišćenje i osigurajte higijenski čist i osvježen prostor!",
     image: "/photos/dubinsko-ciscenje-namjestaja-zagreb-zapresic.webp",
     heroImg: "/photos/dubsinko-ciscenje-zagreb.webp",
     heroImgMob: "/photos/dubinsko-ciscenje-namjestaja.webp",

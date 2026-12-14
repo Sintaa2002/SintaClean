@@ -19,6 +19,7 @@
         { opcija: "sredstvo za čišćenje(0.5L -> 5/6L) besplatno", price: 0 },
         { opcija: "dostava na kućnu adresu", price: 10 }
       ],
+      zapresic: 1
     },
     {
       id: 2,
@@ -37,6 +38,7 @@
       dodatneOpcije: [
         { opcija: "dostava na kućnu adresu", price: 10 }
       ],
+      zapresic: 1
     },
     {
       id: 3,
@@ -55,6 +57,7 @@
       dodatneOpcije: [
         { opcija: "dostava na kućnu adresu", price: 10 }
       ],
+      zapresic: 1
     },
     {
       id: 4,
@@ -73,6 +76,7 @@
       dodatneOpcije: [
         { opcija: "dostava na kućnu adresu", price: 20 }
       ],
+      zapresic: 0
     },
     {
       id: 5,
@@ -91,6 +95,7 @@
       dodatneOpcije: [
         { opcija: "dostava na kućnu adresu", price: 20 }
       ],
+      zapresic: 0
     },
     {
       id: 6,
@@ -109,6 +114,7 @@
       dodatneOpcije: [
         { opcija: "dostava na kućnu adresu", price: 10 }
       ],
+      zapresic: 0
     },
     {
       id: 7,
@@ -127,6 +133,7 @@
       dodatneOpcije: [
         { opcija: "dostava na kućnu adresu", price: 10 }
       ],
+      zapresic: 1
     },
     {
       id: 8,
@@ -144,5 +151,6 @@
       ],
       dodatneOpcije: [
       ],
+      zapresic: 1
     }
   ];

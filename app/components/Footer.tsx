@@ -46,7 +46,7 @@ export default function Kontakti() {
 
       {/* Donji copyright */}
       <div className="mt-10 border-t border-gray-700 pt-4 text-center text-gray-400 text-sm">
-        © {new Date().getFullYear()} ŠINTA CLEAN Sva prava pridržana. | vl.Mateo Šintić
+        © {new Date().getFullYear()} ŠINTA CLEAN Sva prava pridržana. | vl.Mateo Šintić | web by ŠINTA
       </div>
     </footer>
   );

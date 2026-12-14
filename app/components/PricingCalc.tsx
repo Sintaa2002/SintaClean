@@ -16,9 +16,10 @@ interface PricingCalculatorProps {
   prices: PriceOption[];
   aparatSlug: string;
   dodatneOpcije?: DodatneOpcije[];
+  zapresic: number;
 }
 
-export default function PricingCalculator({ prices, aparatSlug, dodatneOpcije = [] }: PricingCalculatorProps) {
+export default function PricingCalculator({ prices, aparatSlug, dodatneOpcije = [], zapresic }: PricingCalculatorProps) {
   // Stanje za odabranu opciju najma (po defaultu prvi paket)
   const [selectedPrice, setSelectedPrice] = useState(prices?.[0]?.price || 0);
   const [selectedDays, setSelectedDays] = useState(prices?.[0]?.days || 0);
@@ -56,14 +57,28 @@ Dodajte svoj tekst ovdje:`;
 
   return (
     <div>
+
       <h2 className="text-2xl font-bold mb-5 text-gray-900">
         Cijena najma
-        <p className="text-xs text-gray-500">
-          Samostalno preuzimanje u Zaprešiću
-        </p>
-        <p className="text-xs text-gray-500">
-          Besplatna dostava za Zaprešić
-        </p>
+        {Number(zapresic) === 1 ? (
+          <>
+            <p className="text-xs text-gray-500">
+              Samostalno preuzimanje u Zaprešiću
+            </p>
+            <p className="text-xs text-gray-500">
+              Besplatna dostava za Zaprešić
+            </p>
+          </>
+        ) : (
+          <>
+            <p className="text-xs text-gray-500">
+              Samostalno preuzimanje u Ses.Kraljevcu
+            </p>
+            <p className="text-xs text-gray-500">
+              Besplatna dostava za Ses.Kraljevec
+            </p>
+          </>
+        )}
       </h2>
 
       <div className="grid gap-4">

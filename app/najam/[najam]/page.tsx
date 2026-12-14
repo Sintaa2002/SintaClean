@@ -134,7 +134,7 @@ export default async function AparatPage({
               </div>
             ))}
           </div>*/}
-          <PricingCalculator prices={aparat.prices} aparatSlug={aparat.najam} dodatneOpcije={aparat.dodatneOpcije} />
+          <PricingCalculator prices={aparat.prices} aparatSlug={aparat.najam} dodatneOpcije={aparat.dodatneOpcije} zapresic={aparat.zapresic} />
 
           {/*<a
             href="/kontakt"

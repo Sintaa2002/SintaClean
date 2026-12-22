@@ -23,7 +23,7 @@ export function HeroPocetna() {
           ŠINTA CLEAN
         </h1>
         <p className="text-lg md:text-xl max-w-2xl">
-          Čistoća počinje s nama
+          Kao da čistimo sebi
         </p>
         <a href="/usluge" className="bg-gradient-to-br from-blue-600 to-transparent active:from-transparent active:to-blue-500 hover:from-transparent hover:to-blue-600 transition-all duration-300 ease-in-out 
                                 text-white font-semibold mt-10 py-3 px-8 rounded-lg shadow-md transform hover:-translate-y-1 hover:shadow-lg">
